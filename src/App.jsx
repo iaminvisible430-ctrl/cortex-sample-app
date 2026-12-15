@@ -1,0 +1,6 @@
+import { useState } from "react";
+
+export default function App() {
+  const [count, setCount] = useState(0);
+  return <main className="shell"><nav><div className="brand"><span className="mark">C</span> CORTEX <span className="muted">/ SAMPLE</span></div><span className="status"><i/> SYSTEM ONLINE</span></nav><section className="hero"><p className="eyebrow">A SMALL TEST. A FULL DEPLOYMENT.</p><h1>Built with <span>Cortex.</span></h1><p className="intro">A minimal React application created through Cortex Agent, pushed to GitHub, and prepared for Vercel deployment.</p><div className="panel"><div><p className="eyebrow">INTERACTION TEST</p><h2>{count}</h2><p className="muted">Button clicks registered</p></div><button onClick={() => setCount(v => v + 1)}>Increment <b>↗</b></button></div><div className="checks"><div><span>01</span><strong>React + Vite</strong><small>Application scaffold</small></div><div><span>02</span><strong>GitHub</strong><small>Repository connection</small></div><div><span>03</span><strong>Vercel</strong><small>Deployment verification</small></div></div></section><footer><span>© 2026 CORTEX SAMPLE</span><span>CURIOUSLY BUILT. CLEANLY SHIPPED.</span></footer></main>;
+}
